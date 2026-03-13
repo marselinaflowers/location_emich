@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "669728067164",
+    "project_id": "location-emich",
+    "storage_bucket": "location-emich.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669728067164:android:55f24da35d1c62c3b6a099",
+        "android_client_info": {
+          "package_name": "com.example.location_emich"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeDALLsuEl-fgIQxNqYkBbGL7LrpzgECY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
